@@ -227,8 +227,6 @@ Information & Communication Technology (ICT)
 
 # 💭 Favorite Quote
 
-> कर्मण्येवाधिकारस्ते मा फलेषु कदाचन
-
 *"You have the right to work, but never to the fruits of work."*
 
 ---
