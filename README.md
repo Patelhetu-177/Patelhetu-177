@@ -23,7 +23,7 @@
 🏫 **Pandit Deendayal Energy University (PDEU), Gandhinagar**
 📈 **CGPA: 8.83**
 💼 Software Engineer | Full Stack Developer | GenAI
-🚀 Building scalable web and mobile applications using **MERN**, **Next.js**, **React Native**, **MongoDB**, **PostgreSQL**, **Prisma** and **AWS**
+🚀 Building scalable web and mobile applications using **MERN**, **Next.js**, **React Native**, **MongoDB**, **PostgreSQL** and **AWS**
 🤖 Passionate about **GenAI**, **Agentic AI**, **LLMs**, **System Design**, and **Cloud Architecture**
 🧠 Solved **500+ LeetCode Problems** with a rating of **1572**
 ⭐ **CodeChef 3★ Programmer** with a rating of **1653**
